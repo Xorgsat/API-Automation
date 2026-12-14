@@ -78,6 +78,7 @@ jobs:
         working-directory: playwright-api
         run: |
           npm ci
+          npx playwright install --with-deps chromium
 
       - name: Run Playwright API Suite
         working-directory: playwright-api
